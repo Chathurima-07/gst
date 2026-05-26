@@ -1,0 +1,21 @@
+{
+  "name": "Sri Krishna Tex GST Billing",
+  "short_name": "GST Billing",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F111A",
+  "theme_color": "#000080",
+  "description": "GST Billing System for Sri Krishna Tex",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
